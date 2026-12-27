@@ -6,6 +6,7 @@ const tools = [
     { name: "DeepL Translator", link: "https://www.deepl.com", category: "research", type: "Free & Paid", description: "AI-powered translation tool." },
     { name: "Synthesia", link: "https://www.synthesia.io", category: "video", type: "Paid", description: "AI-powered video creation with avatars." },
     { name: "Runway ML", link: "https://runwayml.com", category: "video", type: "Free & Paid", description: "AI-powered video editing & effects." },
+    { name: "LobbyClip", link: "https://www.lobbyclip.com/", category: "video", type: "Paid", description: "Turns two photos into Hotel Lobby-style duo clips for friends, couples or pets; 1-15-second 480p/720p MP4 export." },
     { name: "GitHub Copilot", link: "https://github.com/features/copilot", category: "coding", type: "Paid", description: "AI-powered code auto-completion." },
     { name: "Deepsick AI", link: "https://deepsick.ai", category: "coding", type: "Free & Paid", description: "AI-driven deep learning automation." },
     { name: "Tabnine", link: "https://www.tabnine.com", category: "coding", type: "Free & Paid", description: "AI-based coding assistant." },
